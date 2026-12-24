@@ -50,6 +50,56 @@ jobs:
           mkdir _site
           cp -r index.html sitemap.xml robots.txt en it img fonts _site/
 
+      # ---- Password protection (temporary) -------------------------------------
+      # While PROTECT is "true", every HTML page is encrypted with StatiCrypt and
+      # can be read only after entering the password stored in the repository secret
+      # SITE_PASSWORD (Settings > Secrets and variables > Actions).
+      # Search engines are also told not to index the site.
+      # To open the site to everyone: set PROTECT to "false" (or delete this step).
+      - name: Protect the site with a password
+        env:
+          PROTECT: "true"
+          STATICRYPT_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+          # Not secret. Keep it unchanged so "Remember me" survives new deployments.
+          STATICRYPT_SALT: 6eded9e1839f6dffc904aa28e68bd9d2
+        run: |
+          if [ "$PROTECT" != "true" ]; then
+            echo "Password protection is off: publishing the site in the clear."
+            exit 0
+          fi
+          if [ -z "$STATICRYPT_PASSWORD" ]; then
+            echo "::error::The secret SITE_PASSWORD is missing. Add it in Settings > Secrets and variables > Actions, or set PROTECT to \"false\"."
+            exit 1
+          fi
+
+          # keep search engines away while the site is protected
+          printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
+          rm -f _site/sitemap.xml
+
+          # encrypt index.html and every page in en/ and it/, in place
+          cd _site
+          npx --yes staticrypt@3.5.4 index.html en it -r -d . \
+            --config false \
+            --salt "$STATICRYPT_SALT" \
+            --short \
+            --remember 30 \
+            --template-title "Robo-Gym" \
+            --template-instructions "Sito in anteprima: inserisci la password. / Preview site: please enter the password." \
+            --template-placeholder "Password" \
+            --template-button "Entra / Enter" \
+            --template-remember "Ricordami / Remember me" \
+            --template-error "Password errata / Wrong password" \
+            --template-color-primary "#0c85e8" \
+            --template-color-secondary "#f1f1ef"
+
+          # ask search engines not to index the password pages
+          find . -name '*.html' -exec sed -i 's#<head>#<head>\n<meta name="robots" content="noindex, nofollow">#' {} +
+
+          # stop the build if any page was left unencrypted
+          if grep -rL 'staticrypt' --include='*.html' . | grep -q .; then
+            echo "::error::Some pages were not encrypted:"; grep -rL 'staticrypt' --include='*.html' .; exit 1
+          fi
+
       - name: Upload the site
         uses: actions/upload-pages-artifact@v3
         with:
