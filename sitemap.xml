@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/chi-siamo/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/en/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/research/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/ricerca/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/en/facility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/facility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/laboratorio/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/en/people/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/people/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/persone/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/contatti/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/it/chi-siamo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/chi-siamo/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/it/ricerca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/research/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/ricerca/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/it/laboratorio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/facility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/laboratorio/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/it/persone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/people/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/persone/"/>
+  </url>
+  <url>
+    <loc>https://automation-robotics-machines.github.io/robo-gym/it/contatti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://automation-robotics-machines.github.io/robo-gym/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://automation-robotics-machines.github.io/robo-gym/it/contatti/"/>
+  </url>
+</urlset>

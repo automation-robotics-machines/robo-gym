@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://automation-robotics-machines.github.io/robo-gym/sitemap.xml
